@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Jurusan - AKADEMIK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NASALMAI</div>
+        <div class="profile">
+            <img src="https://via.placeholder.com/40" alt="Profile">
+            <span>Admin</span>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li class="dropdown">
+                <a href="#">Data Siswa</a>
+                <div class="dropdown-content">
+                    <a href="siswa.html">Siswa</a>
+                    <a href="kelas.html">Kelas</a>
+                    <a href="jurusan.html">Jurusan</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Data Jurusan</h1>
+        <div class="form-container fade-in">
+            <h2>Tambah/Edit Jurusan</h2>
+            <form id="jurusan-form">
+                <div class="form-group">
+                    <label for="nama-jurusan">Nama Jurusan:</label>
+                    <input type="text" id="nama-jurusan" name="nama-jurusan" placeholder="Masukkan nama jurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="kode-jurusan">Kode Jurusan:</label>
+                    <input type="text" id="kode-jurusan" name="kode-jurusan" placeholder="Masukkan kode jurusan" required>
+                </div>
+                <div class="form-group">
+                    <label for="deskripsi">Deskripsi:</label>
+                    <input type="text" id="deskripsi" name="deskripsi" placeholder="Masukkan deskripsi jurusan" required>
+                </div>
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-edit" id="save-jurusan-btn">Simpan</button>
+                    <button type="button" class="btn btn-delete" id="cancel-jurusan-btn">Batal</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="table-container fade-in">
+            <h2>Daftar Jurusan</h2>
+            <table id="jurusan-table">
+                <thead>
+                    <tr>
+                        <th>Nama Jurusan</th>
+                        <th>Kode Jurusan</th>
+                        <th>Deskripsi</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="jurusan-tbody">
+                    <tr>
+                        <td>Pengembangan Perangkat Lunak dan Gim</td>
+                        <td>PPLG</td>
+                        <td>Jurusan yang fokus pada pengembangan software dan game</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NASALMAI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

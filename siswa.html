@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Siswa - AKADEMIK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NASALMAI</div>
+        <div class="profile">
+            <img src="https://via.placeholder.com/40" alt="Profile">
+            <span>Admin</span>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li class="dropdown">
+                <a href="#">Data Siswa</a>
+                <div class="dropdown-content">
+                    <a href="siswa.html">Siswa</a>
+                    <a href="kelas.html">Kelas</a>
+                    <a href="jurusan.html">Jurusan</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Data Siswa PPLG 3</h1>
+        <div class="form-container fade-in">
+            <h2>Tambah/Edit Siswa</h2>
+            <form id="siswa-form">
+                <div class="form-group">
+                    <label for="nomor-urut">Nomor Urut:</label>
+                    <input type="number" id="nomor-urut" name="nomor-urut" placeholder="Masukkan nomor urut" required>
+                </div>
+                <div class="form-group">
+                    <label for="nama-siswa">Nama Siswa:</label>
+                    <input type="text" id="nama-siswa" name="nama-siswa" placeholder="Masukkan nama siswa" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenis-kelamin">Jenis Kelamin:</label>
+                    <select id="jenis-kelamin" name="jenis-kelamin" required>
+                        <option value="">Pilih jenis kelamin</option>
+                        <option value="L">L</option>
+                        <option value="P">P</option>
+                    </select>
+                </div>
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-edit" id="save-siswa-btn">Simpan</button>
+                    <button type="button" class="btn btn-delete" id="cancel-siswa-btn">Batal</button>
+                </div>
+            </form>
+        </div>
+        <div class="table-container fade-in">
+            <h2>Daftar Siswa</h2>
+            <table id="siswa-table">
+                <thead>
+                    <tr>
+                        <th>NOMOR URUT</th>
+                        <th>NAMA SISWA</th>
+                        <th>L/P</th>
+                        <th>AKSI</th>
+                    </tr>
+                </thead>
+                <tbody id="siswa-tbody">
+                    <tr>
+                        <td>1</td>
+                        <td>ABYAN ALFARIZI</td>
+                        <td>L</td>
+                        <td>
+                            <div class="btn-group">
+                                <button class="btn btn-edit">Edit</button>
+                                <button class="btn btn-delete">Hapus</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>AISYAH CHYNTIA DEVANTARA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>ALIVIA CAHAYA LUKMANA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>ANDINI NOVRIANI</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>ASYIFA NURMAULIDYA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>BAGUS PAMBUDI PRIYAMBODO</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>BRAMANTYO ARSYA WIJAYA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>CRISNA JULIANA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>DAVIN ALFARREL NASRULLAH</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>DEMA ARYA RAMADHAN</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>DON MATTEU ABIE WEWENGKANG</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>FANEZA PUTRI</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>FARIS AHMAD GHAISAN</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>HABIB RAMADHAN</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>ILHAM MUHAMAD FAHRI</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>INTAN NURAENI</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>KHAIRA PUTRI MADANI</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>LULU MAULIDA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>MAISIE ANZALA MARAMIS</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>MUHAMAD ADITYA SAPUTRA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>MUHAMAD ANZAS ADZAHRI</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>MUHAMMAD ALIF FATIR SYA'BANI</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>MUHAMMAD CANDRA KUSUMA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>MUHAMMAD HAFIYZ NURHIDAYAH</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>MUHAMMAD NOVAL AIDIL ADHA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>MUHAMMAD RAJIB ZAHIR</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>MUHAMMAD REFAN ABIENA WAFA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>MUTIA KHAMELIA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>NADINE SHAHMINA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>NAZHRIL RIZKY ALFIANSYAH</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>NIKO KEANDRE ADINATA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>NUR SYIFA FAUZIAH</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>33</td>
+                        <td>OKTAVIA INDRIANI</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>34</td>
+                        <td>RAFI UDDIN</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>35</td>
+                        <td>RAFLI</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>36</td>
+                        <td>RANTY DWI OKTAVIA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>REISYA AULIAUL JANNAH</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>38</td>
+                        <td>RESTU ALFARIZHI</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>REVAND AQILA AL HAFIZ</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>RIZKY MAULANA</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>41</td>
+                        <td>SALSABIILA AZZAHRA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>SITI AINUN</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>43</td>
+                        <td>SITI SALWA AULIA</td>
+                        <td>P</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>44</td>
+                        <td>SULTHAN AZZAM RIZKQULLAH</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>45</td>
+                        <td>TARUNA JAYALAKSANA SUWARMAN</td>
+                        <td>L</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+
+    <footer>
+        <p>&copy; 2025 NASALMAI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

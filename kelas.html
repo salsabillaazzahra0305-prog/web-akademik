@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Kelas - AKADEMIK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NASALMAI</div>
+        <div class="profile">
+            <img src="https://via.placeholder.com/40" alt="Profile">
+            <span>Admin</span>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li class="dropdown">
+                <a href="#">Data Siswa</a>
+                <div class="dropdown-content">
+                    <a href="siswa.html">Siswa</a>
+                    <a href="kelas.html">Kelas</a>
+                    <a href="jurusan.html">Jurusan</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Data Kelas</h1>
+        <div class="form-container fade-in">
+            <h2>Tambah/Edit Kelas</h2>
+            <form id="kelas-form">
+                <div class="form-group">
+                    <label for="nama-kelas">Nama Kelas:</label>
+                    <input type="text" id="nama-kelas" name="nama-kelas" placeholder="Masukkan nama kelas" required>
+                </div>
+                <div class="form-group">
+                    <label for="tingkat">Tingkat:</label>
+                    <select id="tingkat" name="tingkat" required>
+                        <option value="">Pilih tingkat</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="jurusan">Jurusan:</label>
+                    <input type="text" id="jurusan" name="jurusan" placeholder="Masukkan jurusan" required>
+                </div>
+                <div class="btn-group">
+                    <button type="submit" class="btn btn-edit" id="save-btn">Simpan</button>
+                    <button type="button" class="btn btn-delete" id="cancel-btn">Batal</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="table-container fade-in">
+            <h2>Daftar Kelas</h2>
+            <table id="kelas-table">
+                <thead>
+                    <tr>
+                        <th>Nama Kelas</th>
+                        <th>Tingkat</th>
+                        <th>Jurusan</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="kelas-tbody">
+                    <tr>
+                        <td>PPLG 3</td>
+                        <td>10</td>
+                        <td>PPLG</td>
+                        <td>
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Hapus</button>
+                        </td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NASALMAI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
